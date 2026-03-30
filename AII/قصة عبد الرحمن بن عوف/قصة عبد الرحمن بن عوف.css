@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
+
+:root {
+    --primary-color: #D4AF37; /* Rich Gold */
+    --secondary-color: #064E3B; /* Deep Emerald Green */
+    --bg-gradient: linear-gradient(135deg, #022C22 0%, #064E3B 100%);
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --text-main: #F3F4F6;
+    --text-muted: #D1D5DB;
+}
+
+body {
+    margin: 0;
+    padding: 2rem 1rem;
+    font-family: 'Cairo', sans-serif;
+    background: var(--bg-gradient);
+    color: var(--text-main);
+    direction: rtl; /* Sets the layout to Right-to-Left by default */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+}
+
+/* Header Section styling */
+.header {
+    background: var(--card-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(212, 175, 55, 0.2); /* Subtle gold border */
+    border-radius: 24px;
+    padding: 2.5rem;
+    margin-bottom: 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Elegant gold line at the top of the header */
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+}
+
+.header p {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1.2rem 1rem;
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header p:hover {
+    transform: translateY(-5px);
+    background: rgba(212, 175, 55, 0.15); /* Gold tint on hover */
+    border-color: rgba(212, 175, 55, 0.4);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), inset 0 2px 4px rgba(212, 175, 55, 0.1);
+    color: var(--primary-color);
+}
+
+/* Content Section styling */
+.content {
+    background: var(--card-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 24px;
+    padding: 3.5rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+/* Islamic geometric subtle background pattern */
+.content::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: radial-gradient(rgba(212, 175, 55, 0.05) 2px, transparent 2px);
+    background-size: 30px 30px;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 24px;
+}
+
+.content p {
+    font-family: 'Amiri', serif; /* Classic Arabic font for reading */
+    font-size: 1.5rem;
+    line-height: 2.2;
+    color: var(--text-main);
+    white-space: pre-line; /* Essential to render the line breaks naturally from the HTML */
+    text-align: justify;
+    margin: 0;
+    text-justify: inter-word;
+}
+
+/* Smooth Fade-up Animations */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.header {
+    animation: fadeUp 0.8s ease-out;
+}
+
+.content {
+    animation: fadeUp 0.8s ease-out 0.2s backwards;
+}
+
+.back {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.back a {
+    display: inline-block;
+    padding: 12px 40px;
+    background: var(--glass-bg);
+    border: 1px solid rgba(255, 210, 125, 0.3);
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-family: 'Lemonada', cursive;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.back a:hover {
+    color: var(--bg-color);
+    background: var(--primary-color);
+    box-shadow: 0 0 15px rgba(255, 210, 125, 0.4);
+    transform: translateY(-3px);
+}
+
+/* Responsive adjustments for mobile devices */
+@media (max-width: 768px) {
+    body {
+        padding: 1.5rem 1rem;
+    }
+    
+    .header {
+        grid-template-columns: 1fr 1fr;
+        padding: 1.5rem;
+        border-radius: 20px;
+    }
+    
+    .content {
+        padding: 2rem 1.5rem;
+        border-radius: 20px;
+    }
+    
+    .content p {
+        font-size: 1.25rem;
+        line-height: 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        grid-template-columns: 1fr;
+    }
+    
+    .header p {
+        font-size: 1rem;
+        padding: 1rem;
+    }
+}

@@ -1,0 +1,481 @@
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Lemonada:wght@300..700&display=swap');
+
+:root {
+    --bg-color: #071712;
+    --primary-color: #ffd27d;
+    --secondary-color: #0b9c6f;
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-hover: rgba(255, 255, 255, 0.08);
+    --text-primary: #f0f0f0;
+    --text-secondary: #a0a0a0;
+    --gold-gradient: linear-gradient(135deg, #f9d423 0%, #ff4e50 100%);
+    --emerald-gradient: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    --card-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    background-image:
+        radial-gradient(circle at 15% 50%, rgba(11, 156, 111, 0.15), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(255, 210, 125, 0.1), transparent 25%);
+    background-attachment: fixed;
+    font-family: "Aref Ruqaa", serif;
+    color: var(--text-primary);
+    overflow-x: hidden;
+    direction: rtl;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 210, 125, 0.3);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-color);
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    width: 90%;
+    max-width: 1000px;
+    height: auto;
+    min-height: 400px;
+    margin: 30px auto 50px;
+    padding: 3rem;
+    border-radius: 30px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+.logo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.05), transparent);
+    transform: skewX(-25deg);
+    animation: shine 8s infinite;
+}
+
+@keyframes shine {
+    0% {
+        left: -100%;
+    }
+
+    20% {
+        left: 200%;
+    }
+
+    100% {
+        left: 200%;
+    }
+}
+
+.logo img {
+    width: 250px;
+    height: auto;
+    filter: drop-shadow(0 0 20px rgba(255, 210, 125, 0.4));
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.logo p {
+    color: var(--primary-color);
+    font-size: 5rem;
+    line-height: 1.2;
+    text-align: center;
+    text-shadow: 0 0 20px rgba(255, 210, 125, 0.3);
+}
+
+.logo .break {
+    color: var(--glass-border);
+    font-size: 4rem;
+    font-weight: 300;
+}
+
+.ayah {
+    width: 90%;
+    max-width: 1000px;
+    text-align: center;
+    background: linear-gradient(135deg, rgba(11, 156, 111, 0.1) 0%, rgba(255, 210, 125, 0.05) 100%);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(10px);
+    padding: 2.5rem;
+    border-radius: 20px;
+    margin: 20px auto 50px;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: var(--card-shadow);
+}
+
+.ayah p {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    line-height: 1.8;
+    font-family: 'Lemonada', cursive;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.ayah:hover {
+    transform: translateY(-5px);
+    background: linear-gradient(135deg, rgba(11, 156, 111, 0.15) 0%, rgba(255, 210, 125, 0.1) 100%);
+    border-color: rgba(255, 210, 125, 0.3);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6), 0 0 20px rgba(255, 210, 125, 0.1);
+}
+
+.nav {
+    position: sticky;
+    top: 20px;
+    z-index: 100;
+    margin: 0 auto 50px;
+    border-radius: 50px;
+    background: rgba(10, 20, 15, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 210, 125, 0.15);
+    padding: 10px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.nav ul li {
+    position: relative;
+}
+
+.nav ul li a {
+    display: block;
+    padding: 12px 25px;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    font-family: 'Lemonada', cursive;
+}
+
+.nav ul li a:hover {
+    color: var(--bg-color);
+    background: var(--primary-color);
+    box-shadow: 0 0 15px rgba(255, 210, 125, 0.4);
+    transform: translateY(-2px);
+}
+
+.quran>p[id],
+.azcar>p[id],
+.adia>p,
+.qisas>p,
+.ghazawat>p {
+    width: fit-content;
+    margin: 40px auto 40px;
+    color: var(--primary-color);
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    position: relative;
+    padding: 10px 50px;
+    text-shadow: 0 0 15px rgba(255, 210, 125, 0.2);
+    display: block;
+}
+
+.quran>p[id]::before,
+.quran>p[id]::after,
+.azcar>p[id]::before,
+.azcar>p[id]::after,
+.adia>p::before,
+.adia>p::after,
+.qisas>p::before,
+.qisas>p::after,
+.ghazawat>p::before,
+.ghazawat>p::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+}
+
+.quran>p[id]::before,
+.azcar>p[id]::before,
+.adia>p::before,
+.qisas>p::before,
+.ghazawat>p::before {
+    right: 0px;
+}
+
+.quran>p[id]::after,
+.azcar>p[id]::after,
+.adia>p::after,
+.qisas>p::after,
+.ghazawat>p::after {
+    left: 0px;
+}
+
+.quran,
+.azcar,
+.adia,
+.qisas,
+.ghazawat {
+    width: 100%;
+}
+
+.surah {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 25px;
+    width: 95%;
+    max-width: 1400px;
+    margin: 0 auto 60px;
+}
+
+.azcar-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    width: 95%;
+    max-width: 1400px;
+    margin: 0 auto 60px;
+}
+
+.adia-card,
+.qisas-card,
+.ghazawat-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    width: 95%;
+    max-width: 1400px;
+    margin: 0 auto 60px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 25px 15px 0;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: var(--card-shadow);
+    position: relative;
+    z-index: 1;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(255, 210, 125, 0.1) 0%, rgba(11, 156, 111, 0.1) 100%);
+    opacity: 0;
+    z-index: -1;
+    transition: opacity 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: rgba(255, 210, 125, 0.4);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 20px rgba(11, 156, 111, 0.2);
+}
+
+.card:hover::before {
+    opacity: 1;
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    transition: transform 0.5s ease;
+    filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.3));
+}
+
+.card:hover img {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.name-surah,
+.name-azcar,
+.name-adia,
+.name-qisas,
+.name-ghazawat {
+    width: calc(100% + 30px);
+    background: rgba(0, 0, 0, 0.4);
+    border-top: 1px solid var(--glass-border);
+    padding: 15px;
+    text-align: center;
+    transition: background 0.3s ease;
+}
+
+.card:hover .name-surah,
+.card:hover .name-azcar,
+.card:hover .name-adia,
+.card:hover .name-qisas,
+.card:hover .name-ghazawat {
+    background: rgba(255, 210, 125, 0.1);
+}
+
+.card a {
+    text-decoration: none;
+    color: var(--text-primary);
+    font-size: 1.4rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    display: block;
+}
+
+.card:hover a {
+    color: var(--primary-color);
+}
+
+@media (max-width: 900px) {
+    .logo {
+        flex-direction: column;
+        padding: 2rem;
+        gap: 1.5rem;
+    }
+
+    .logo img {
+        width: 180px;
+    }
+
+    .logo p {
+        font-size: 3.5rem;
+    }
+
+    .logo .break {
+        display: none;
+    }
+
+    .nav {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .nav ul {
+        gap: 5px;
+    }
+
+    .nav ul li a {
+        padding: 8px 15px;
+        font-size: 1rem;
+    }
+
+    .ayah p {
+        font-size: 1.4rem;
+    }
+
+    .quran>p[id],
+    .azcar>p[id],
+    .adia>p,
+    .qisas>p,
+    .ghazawat>p {
+        font-size: 2.2rem;
+        padding: 10px 30px;
+    }
+
+    .quran>p[id]::before,
+    .quran>p[id]::after,
+    .azcar>p[id]::before,
+    .azcar>p[id]::after,
+    .adia>p::before,
+    .adia>p::after {
+        width: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .surah {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .azcar-card,
+    .adia-card,
+    .qisas-card,
+    .ghazawat-card {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 15px 10px 0;
+    }
+
+    .card img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .name-surah,
+    .name-azcar,
+    .name-adia,
+    .name-qisas,
+    .name-ghazawat {
+        width: calc(100% + 20px);
+        padding: 10px;
+    }
+
+    .card a {
+        font-size: 1.1rem;
+    }
+}
