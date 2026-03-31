@@ -134,7 +134,7 @@ body {
     color: #f4f9f5;
     font-weight: 600;
     transition: color 0.3s ease;
-    cursor: default;
+    cursor: pointer;
     position: relative;
     padding: 10px;
     border-radius: 12px;
