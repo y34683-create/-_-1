@@ -475,7 +475,5 @@ body {
         padding: 10px;
     }
 
-    .card a {
-        font-size: 1.1rem;
-    }
+    .card a{font-size: 1.1rem;}
 }
