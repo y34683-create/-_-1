@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap');
 
 * {
     margin: 0;
@@ -16,7 +16,7 @@ body {
     align-items: center;
     min-height: 100vh;
     width: 100%;
-    font-family: 'Cairo', sans-serif;
+    font-family: 'Amiri Quran', serif;
     overflow-x: hidden;
     direction: rtl;
 }
@@ -76,7 +76,7 @@ body {
     border-radius: 24px;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
     align-items: center;
-    text-align: center;
+    text-align: justify; text-justify: inter-word; line-height: 2.5;
 }
 
 .surah .verse {
@@ -87,13 +87,15 @@ body {
     transition: color 0.3s ease, transform 0.3s ease, background 0.3s ease;
     cursor: default;
     position: relative;
-    padding: 0.8rem 1.5rem;
+    padding: 0 0.5rem;
     border-radius: 12px;
+
+    display: inline;
 }
 
 .surah .verse:hover {
     color: #d4af37;
-    transform: scale(1.02);
+    
     background: rgba(255, 255, 255, 0.04);
 }
 
@@ -188,4 +190,12 @@ body {
         font-size: 1.6rem;
         padding: 0.5rem 1rem;
     }
+}
+
+
+.ayah-number {
+    color: #d4af37;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin: 0 0.3rem;
 }
