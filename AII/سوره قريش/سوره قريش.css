@@ -1,4 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap');
+
+
 
 
 * {
@@ -17,10 +19,12 @@ body {
     align-items: center;
     min-height: 100vh;
     width: 100%;
-    font-family: 'Amiri Quran', serif;
+    font-family: 'Aref Ruqaa', serif;
     overflow-x: hidden;
     direction: rtl;
-}
+
+    text-align: right;
+    line-height: 1.8;}
 
 .main {
     width: 100%;
@@ -189,20 +193,21 @@ body {
 
 .bismillah {
     text-align: center; /* Center Bismillah */
-    font-size: 3.5rem;
+    font-size: 22px;
     margin-bottom: 4rem; /* Vertical spacing below */
     color: #d4af37;
-    font-family: 'Amiri Quran', serif;
+    font-family: 'Aref Ruqaa', serif;
     width: 100%;
     pointer-events: none; /* Disable interaction */
     user-select: none; /* Disable selection */
     cursor: default;
-}
+
+    line-height: 2;}
 
 .surah-content {
     text-align: justify; /* Justified text like a real Mushaf */
     text-justify: inter-word;
-    line-height: 2.8; /* Control spacing with line-height */
+    line-height: 2; /* Control spacing with line-height */
     direction: rtl;
     pointer-events: none; /* Disable interaction */
     user-select: none; /* Disable selection */
@@ -210,15 +215,17 @@ body {
     width: 100%;
     margin: 0;
     padding: 0;
-}
+
+    font-size: 22px;}
 
 .verse {
-    font-size: 2.6rem;
+    font-size: 22px;
     color: #f4f9f5;
     display: inline; /* Continuous flow */
     margin: 0;
     padding: 0;
-}
+
+    line-height: 2;}
 
 .ayah-number {
     color: #d4af37;

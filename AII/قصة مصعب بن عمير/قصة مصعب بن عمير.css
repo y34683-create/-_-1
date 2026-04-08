@@ -1,4 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap');
+
+
 
 :root {
     --primary-color: #D4AF37; /* Rich Gold */
@@ -12,7 +14,7 @@
 body {
     margin: 0;
     padding: 2rem 1rem;
-    font-family: 'Cairo', sans-serif;
+    font-family: 'Aref Ruqaa', serif;
     background: var(--bg-gradient);
     color: var(--text-main);
     direction: rtl; /* Sets the layout to Right-to-Left by default */
@@ -20,7 +22,9 @@ body {
     display: flex;
     justify-content: center;
     align-items: flex-start;
-}
+
+    text-align: right;
+    line-height: 1.8;}
 
 .container {
     max-width: 900px;
@@ -105,7 +109,7 @@ body {
 }
 
 .content p {
-    font-family: 'Amiri', serif; /* Classic Arabic font for reading */
+    font-family: 'Aref Ruqaa', serif; /* Classic Arabic font for reading */
     font-size: 1.5rem;
     line-height: 2.2;
     color: var(--text-main);
@@ -142,7 +146,7 @@ body {
     color: var(--text-primary);
     text-decoration: none;
     font-size: 1.4rem;
-    font-family: 'Lemonada', cursive;
+    font-family: 'Aref Ruqaa', serif;
     border-radius: 30px;
     transition: all 0.3s ease;
     backdrop-filter: blur(10px);

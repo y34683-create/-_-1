@@ -1,5 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Lemonada:wght@300..700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap');
+
+
 
 :root {
     --bg-color: #071712;
@@ -28,10 +29,12 @@ body {
         radial-gradient(circle at 15% 50%, rgba(11, 156, 111, 0.15), transparent 25%),
         radial-gradient(circle at 85% 30%, rgba(255, 210, 125, 0.1), transparent 25%);
     background-attachment: fixed;
-    font-family: "Aref Ruqaa", serif;
+    font-family: 'Aref Ruqaa', serif;
     color: var(--text-primary);
     overflow-x: hidden;
     direction: rtl;
+    text-align: right;
+    line-height: 1.8;
 }
 
 ::-webkit-scrollbar {
@@ -152,15 +155,16 @@ body {
     margin: 20px auto 50px;
     transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
     box-shadow: var(--card-shadow);
-}
+
+    font-size: 22px;
+    line-height: 2;}
 
 .ayah p {
     color: var(--primary-color);
     font-size: 1.8rem;
-    line-height: 1.8;
-    font-family: 'Lemonada', cursive;
+    line-height: 2;
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
-    font-family: 'Amiri Quran', serif;
+    font-family: 'Aref Ruqaa', serif;
 }
 
 .ayah:hover {
@@ -204,7 +208,7 @@ body {
     font-size: 1.2rem;
     border-radius: 30px;
     transition: all 0.3s ease;
-    font-family: 'Lemonada', cursive;
+    font-family: 'Aref Ruqaa', serif;
 }
 
 .nav ul li a:hover {
